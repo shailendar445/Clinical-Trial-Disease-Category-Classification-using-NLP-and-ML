@@ -1,0 +1,187 @@
+{
+  "best_model_name": "Linear SVM",
+  "all_results": {
+    "Logistic Regression": {
+      "accuracy": 0.942243950944647,
+      "precision": 0.9431631936233251,
+      "recall": 0.942243950944647,
+      "f1_score": 0.9420365505366831
+    },
+    "Linear SVM": {
+      "accuracy": 0.9442326814716606,
+      "precision": 0.9446531983309272,
+      "recall": 0.9442326814716606,
+      "f1_score": 0.9441809596665255
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.896917467683129,
+      "precision": 0.9030721344947948,
+      "recall": 0.896917467683129,
+      "f1_score": 0.8972829920563384
+    },
+    "Random Forest": {
+      "accuracy": 0.9181305933046072,
+      "precision": 0.922732782052882,
+      "recall": 0.9181305933046072,
+      "f1_score": 0.9171839830133326
+    }
+  },
+  "confusion_matrix": [
+    [
+      1779,
+      20,
+      19,
+      14,
+      2,
+      7,
+      1,
+      15
+    ],
+    [
+      47,
+      3162,
+      7,
+      8,
+      3,
+      9,
+      0,
+      24
+    ],
+    [
+      31,
+      30,
+      1120,
+      13,
+      5,
+      9,
+      1,
+      27
+    ],
+    [
+      51,
+      12,
+      25,
+      1915,
+      1,
+      11,
+      1,
+      15
+    ],
+    [
+      4,
+      9,
+      4,
+      1,
+      407,
+      2,
+      0,
+      8
+    ],
+    [
+      17,
+      23,
+      15,
+      12,
+      4,
+      634,
+      0,
+      22
+    ],
+    [
+      3,
+      4,
+      12,
+      2,
+      2,
+      1,
+      197,
+      7
+    ],
+    [
+      35,
+      22,
+      24,
+      12,
+      2,
+      17,
+      1,
+      2181
+    ]
+  ],
+  "labels": [
+    "Anxiety",
+    "Breast Cancer",
+    "Chronic Obstructive Pulmonary Disease",
+    "Covid-19",
+    "Glaucoma",
+    "Rheumatoid Arthritis",
+    "Sickle Cell Anemia",
+    "Type 2 Diabetes"
+  ],
+  "classification_report": {
+    "Anxiety": {
+      "precision": 0.9044229791560753,
+      "recall": 0.9579967689822294,
+      "f1-score": 0.930439330543933,
+      "support": 1857.0
+    },
+    "Breast Cancer": {
+      "precision": 0.9634369287020109,
+      "recall": 0.9699386503067484,
+      "f1-score": 0.9666768572302048,
+      "support": 3260.0
+    },
+    "Chronic Obstructive Pulmonary Disease": {
+      "precision": 0.9135399673735726,
+      "recall": 0.9061488673139159,
+      "f1-score": 0.9098294069861901,
+      "support": 1236.0
+    },
+    "Covid-19": {
+      "precision": 0.9686393525543753,
+      "recall": 0.9428852781880847,
+      "f1-score": 0.9555888223552894,
+      "support": 2031.0
+    },
+    "Glaucoma": {
+      "precision": 0.9553990610328639,
+      "recall": 0.9356321839080459,
+      "f1-score": 0.9454123112659698,
+      "support": 435.0
+    },
+    "Rheumatoid Arthritis": {
+      "precision": 0.9188405797101449,
+      "recall": 0.8720770288858322,
+      "f1-score": 0.89484827099506,
+      "support": 727.0
+    },
+    "Sickle Cell Anemia": {
+      "precision": 0.9800995024875622,
+      "recall": 0.8640350877192983,
+      "f1-score": 0.9184149184149184,
+      "support": 228.0
+    },
+    "Type 2 Diabetes": {
+      "precision": 0.9486733362331449,
+      "recall": 0.9507410636442895,
+      "f1-score": 0.9497060744611365,
+      "support": 2294.0
+    },
+    "accuracy": 0.9442326814716606,
+    "macro avg": {
+      "precision": 0.9441314634062188,
+      "recall": 0.9249318661185555,
+      "f1-score": 0.9338644990315877,
+      "support": 12068.0
+    },
+    "weighted avg": {
+      "precision": 0.9446531983309272,
+      "recall": 0.9442326814716606,
+      "f1-score": 0.9441809596665255,
+      "support": 12068.0
+    }
+  },
+  "n_samples": 60337,
+  "n_train": 48269,
+  "n_test": 12068
+}
